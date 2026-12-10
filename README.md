@@ -18,12 +18,12 @@ Every lab lives in its own directory with its own `README.md`, dependencies, and
 
 ## Repository Index
 
-| Lab | Directory | Focus Area & Stack |
-| :--- | :--- | :--- |
-| **01** | [`01-production-vercel-deployment-workflow`](./01-production-vercel-deployment-workflow) | CI/CD pipelines, environment management, and production Next.js deployment workflows |
-| **02** | [`02-automated-recon-scanner`](./02-automated-recon-scanner) | Automated attack-surface enumeration and security reconnaissance tooling |
-| **03** | [`03-quantpilot-mcp-trading-lab`](./03-quantpilot-mcp-trading-lab) | **QuantScript v2** strategies, **QuantPilot MCP** AI-agent config, and Hyperliquid perpetual volume estimator |
-| **—** | [`Hackathon`](./Hackathon) | Rapid prototypes and hackathon builds |
+| Lab | Directory | Status | Focus Area & Stack |
+| :--- | :--- | :--- | :--- |
+| **01** | [`01-production-vercel-deployment-workflow`](./01-production-vercel-deployment-workflow) | Complete | CI/CD, environment management, Next.js |
+| **02** | [`02-automated-recon-scanner`](./02-automated-recon-scanner) | Complete | Attack-surface enumeration |
+| **03** | [`03-quantpilot-mcp-trading-lab`](./03-quantpilot-mcp-trading-lab) | In progress | QuantScript v2, QuantPilot MCP, Hyperliquid |
+| **—** | [`Hackathon`](./Hackathon) | Prototype | Rapid hackathon builds |
 
 ## What Each Lab Covers
 
@@ -93,7 +93,6 @@ None of these labs are production-hardened. Treat them as teaching material.
 
 - Add a shared lab template for consistent structure
 - Add screenshots or terminal recordings per lab
-- Add a status column marking each lab as complete or in progress
 - Add links to write-ups for each completed lab
 
 ## Contributing
