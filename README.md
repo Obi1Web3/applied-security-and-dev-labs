@@ -48,7 +48,7 @@ A holding directory for fast builds completed under time pressure. These are exp
 Navigate into any lab directory and follow its dedicated `README.md`:
 
 ```bash
-git clone [https://github.com/Obi1Web3/applied-security-and-dev-labs.git](https://github.com/Obi1Web3/applied-security-and-dev-labs.git)
+git clone https://github.com/Obi1Web3/applied-security-and-dev-labs.git
 cd applied-security-and-dev-labs
 ```
 
